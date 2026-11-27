@@ -1,0 +1,6 @@
+{
+  "name": "DsKA Costumes Lomé",
+  "description": "Boutique de prêt-à-porter masculin haut de gamme à Lomé (Agoè Minamadou 1). Costumes, chemises, pantalons, chaussures et accessoires de luxe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

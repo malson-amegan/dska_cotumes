@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+  h1, h2, h3, h4, .font-serif-luxury {
+    font-family: 'Cormorant Garamond', serif;
+  }
+}
+
+.bg-gold-gradient {
+  background: linear-gradient(135deg, #DFBE77 0%, #B89B5E 50%, #94783E 100%);
+}
+
+.text-gold-gradient {
+  background: linear-gradient(135deg, #F3E0AA 0%, #B89B5E 50%, #94783E 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.border-gold-subtle {
+  border-color: rgba(184, 155, 94, 0.3);
+}
+
