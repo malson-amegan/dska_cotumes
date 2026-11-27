@@ -16,7 +16,7 @@ export default function FloatingWhatsApp() {
           <span className="relative inline-flex rounded-full h-4 w-4 bg-[#25D366] text-[9px] font-bold text-white items-center justify-center">!</span>
         </span>
         <img
-          src="/public/assets/aistudio/logo-whatsapp_9cc6efdd.jpg"
+          src="/assets/aistudio/logo-whatsapp_9cc6efdd.jpg"
           alt="WhatsApp Logo"
           className="w-full h-full object-cover"
           referrerPolicy="no-referrer"

@@ -52,7 +52,7 @@ export default function Navbar({ lang, setLang, darkMode, setDarkMode }: NavbarP
           <a href="#" className="flex items-center gap-3 group">
             <div className="w-11 h-11 rounded-full overflow-hidden border border-[#B89B5E] bg-black shadow-md flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform p-0.5">
               <img
-                src="/public/assets/aistudio/logo-dska-costumes_7f6500f8.svg"
+                src="/assets/aistudio/logo-dska-costumes_7f6500f8.svg"
                 alt="DsKA Costumes Logo"
                 className="w-full h-full object-contain"
                 referrerPolicy="no-referrer"
